@@ -1,7 +1,7 @@
 {
   "files": {
     "main.css": "/my-portfolio/static/css/main.248e73f2.css",
-    "main.js": "/my-portfolio/static/js/main.ae5a34aa.js",
+    "main.js": "/my-portfolio/static/js/main.bc13b5b2.js",
     "static/media/PageKeeper-About.png": "/my-portfolio/static/media/PageKeeper-About.ecfe87316e7b41a8ede7.png",
     "static/media/PageKeeper-Home.png": "/my-portfolio/static/media/PageKeeper-Home.df579b5f2c29fd6d59b2.png",
     "static/media/PageKeeper-Add.png": "/my-portfolio/static/media/PageKeeper-Add.1eb00b69b979bb8afdb8.png",
@@ -17,10 +17,10 @@
     "static/media/listofstores2.png": "/my-portfolio/static/media/listofstores2.82e958e8ac301737737f.png",
     "index.html": "/my-portfolio/index.html",
     "main.248e73f2.css.map": "/my-portfolio/static/css/main.248e73f2.css.map",
-    "main.ae5a34aa.js.map": "/my-portfolio/static/js/main.ae5a34aa.js.map"
+    "main.bc13b5b2.js.map": "/my-portfolio/static/js/main.bc13b5b2.js.map"
   },
   "entrypoints": [
     "static/css/main.248e73f2.css",
-    "static/js/main.ae5a34aa.js"
+    "static/js/main.bc13b5b2.js"
   ]
 }
