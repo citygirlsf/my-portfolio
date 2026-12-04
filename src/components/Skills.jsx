@@ -28,7 +28,7 @@ export default function Skills() {
         style={{
           background: "#111",
           borderRadius: "24px",
-          padding: "3rem",
+          padding: "clamp(1.5rem, 6vw, 3rem)",
           border: "1px solid #1a1a1a",
         }}
       >
@@ -47,7 +47,7 @@ export default function Skills() {
           style={{
             fontFamily: "'Syne', sans-serif",
             fontWeight: 800,
-            fontSize: "clamp(1.75rem, 3.5vw, 2.75rem)",
+            fontSize: "clamp(1.4rem, 6.5vw, 2.75rem)",
             letterSpacing: "-0.03em",
             lineHeight: 1.1,
             marginBottom: "2rem",

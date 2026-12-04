@@ -10,11 +10,13 @@ const styles = {
     display: "flex",
     alignItems: "center",
     justifyContent: "space-between",
-    padding: "1.2rem 3rem",
+    padding: "1.2rem clamp(1rem, 4vw, 3rem)",
     background: "rgba(10,10,10,0.88)",
     backdropFilter: "blur(12px)",
     borderBottom: "1px solid #1a1a1a",
     transition: "background 0.3s",
+    boxSizing: "border-box",
+    maxWidth: "100vw",
   },
   logo: {
     fontFamily: "'Syne', sans-serif",
@@ -26,8 +28,12 @@ const styles = {
   logoAccent: { color: "#d81eb0" },
   links: {
     display: "flex",
-    gap: "2rem",
+    gap: "clamp(0.75rem, 3vw, 2rem)",
     listStyle: "none",
+    margin: 0,
+    padding: 0,
+    flexWrap: "wrap",
+    justifyContent: "flex-end",
   },
   link: {
     color: "#888",
