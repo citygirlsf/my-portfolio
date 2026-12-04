@@ -1,13 +1,26 @@
 {
   "files": {
     "main.css": "/my-portfolio/static/css/main.248e73f2.css",
-    "main.js": "/my-portfolio/static/js/main.02043c80.js",
+    "main.js": "/my-portfolio/static/js/main.ee46e17f.js",
+    "static/media/PageKeeper-About.png": "/my-portfolio/static/media/PageKeeper-About.ecfe87316e7b41a8ede7.png",
+    "static/media/PageKeeper-Home.png": "/my-portfolio/static/media/PageKeeper-Home.df579b5f2c29fd6d59b2.png",
+    "static/media/PageKeeper-Add.png": "/my-portfolio/static/media/PageKeeper-Add.1eb00b69b979bb8afdb8.png",
+    "static/media/circlesaver-home-desktop.png": "/my-portfolio/static/media/circlesaver-home-desktop.64e341394c1787990374.png",
+    "static/media/Bio-Rad-Page1.png": "/my-portfolio/static/media/Bio-Rad-Page1.cd7fff9a203902d13f76.png",
+    "static/media/Bio-Rad-Page3.png": "/my-portfolio/static/media/Bio-Rad-Page3.13a10623a2f160775278.png",
+    "static/media/coolspot-desktop-home.png": "/my-portfolio/static/media/coolspot-desktop-home.a5713175f045f0723c4f.png",
+    "static/media/CS-Mobile-Products.jpg": "/my-portfolio/static/media/CS-Mobile-Products.605b17a948a1b991fe5a.jpg",
+    "static/media/Bio-Rad-Page2.png": "/my-portfolio/static/media/Bio-Rad-Page2.126427e5661ce5534963.png",
+    "static/media/coolspot-home.jpg": "/my-portfolio/static/media/coolspot-home.398e97eca8dbc3035c81.jpg",
+    "static/media/AddReceipt.png": "/my-portfolio/static/media/AddReceipt.a484901d581c52ea3e03.png",
+    "static/media/LOGIN-RECEIPT-ORGANIZER.png": "/my-portfolio/static/media/LOGIN-RECEIPT-ORGANIZER.d061551d4d36880873c0.png",
+    "static/media/listofstores2.png": "/my-portfolio/static/media/listofstores2.82e958e8ac301737737f.png",
     "index.html": "/my-portfolio/index.html",
     "main.248e73f2.css.map": "/my-portfolio/static/css/main.248e73f2.css.map",
-    "main.02043c80.js.map": "/my-portfolio/static/js/main.02043c80.js.map"
+    "main.ee46e17f.js.map": "/my-portfolio/static/js/main.ee46e17f.js.map"
   },
   "entrypoints": [
     "static/css/main.248e73f2.css",
-    "static/js/main.02043c80.js"
+    "static/js/main.ee46e17f.js"
   ]
 }
